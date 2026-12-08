@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TaskBook</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <h1>TaskBook</h1>
+      <nav aria-label="User authentication">
+        <div id="auth-controls"></div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="card quote-section" aria-label="Daily Advice">
+      <h2>Daily Advice</h2>
+      <blockquote id="advice-text">Loading daily advice...</blockquote>
+      <button id="new-advice-btn" type="button" class="btn-secondary">New Advice</button>
+    </section>
+
+    <section id="login-prompt" class="card hidden" aria-live="polite">
+      <h2>Welcome to TaskBook</h2>
+      <p>Sign in with your GitHub account to create, edit, and manage your personal tasks.</p>
+      <a href="/auth/github" class="btn-primary">Log in with GitHub</a>
+    </section>
+
+    <section id="tasks-section" class="card hidden" aria-label="Your Tasks">
+      <h2>Your Tasks</h2>
+      <form id="task-form">
+        <label for="task-input" class="sr-only">New task title</label>
+        <input
+          type="text"
+          id="task-input"
+          placeholder="Add a new task..."
+          required
+        >
+        <button type="submit" class="btn-primary">Add</button>
+      </form>
+      <p id="error-message" class="error hidden" role="alert"></p>
+      <ul id="task-list"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>CSC 372 Final Project (TaskBook)</p>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>

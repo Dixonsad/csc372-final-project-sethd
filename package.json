@@ -1,0 +1,33 @@
+{
+  "name": "csc372-final-project-sethd",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dixonsad/csc372-final-project-sethd.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Dixonsad/csc372-final-project-sethd/issues"
+  },
+  "homepage": "https://github.com/Dixonsad/csc372-final-project-sethd#readme",
+  "dependencies": {
+    "express": "^5.3.0",
+    "express-session": "^1.19.0",
+    "passport": "^0.7.0",
+    "passport-github2": "^0.1.12",
+    "pg": "^8.23.1"
+  },
+  "type": "module",
+"scripts": {
+  "start": "node server.js",
+  "dev": "node --watch --env-file=.env server.js"
+}
+}
